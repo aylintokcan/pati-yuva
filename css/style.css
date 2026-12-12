@@ -1,0 +1,1012 @@
+
+/* PatiYuva - Ortak renk paleti */
+:root {
+    --zemin: #FAF7F4;
+    --beyaz: #FFFFFF;
+    --metin: #39312D;
+    --ikincil-metin: #685D56;
+    --yesil: #97664F;
+    --yesil-hover: #79513E;
+    --acik-yesil: #EFE4DC;
+    --sicak: #97664F;
+    --acik-sicak: #F3EAE5;
+    --kenarlik: #E5DCD5;
+    --girdi-kenarlik: #CBBDB3;
+    --odak: #B38C76;
+}
+
+/* Genel sayfa ayarları */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--zemin);
+    color: var(--metin);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Üst menü */
+header {
+    background-color: var(--beyaz);
+    color: var(--metin);
+    padding: 20px 6%;
+    border-bottom: 1px solid var(--kenarlik);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+    color: var(--yesil);
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: var(--metin);
+    text-decoration: none;
+    font-size: 16px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+}
+
+nav a:hover {
+    color: var(--yesil);
+}
+
+nav a.aktif {
+    border-bottom: 2px solid var(--sicak);
+    color: var(--yesil);
+    font-weight: bold;
+}
+
+/* Ana içerik */
+main {
+    flex: 1;
+    padding: 40px 6%;
+}
+
+main section {
+    background-color: transparent;
+    padding: 80px 40px;
+    border-radius: 8px;
+}
+
+section h2 {
+    font-size: 38px;
+    color: var(--metin);
+    margin-top: 0;
+}
+
+section p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+section a {
+    display: inline-block;
+    background-color: var(--yesil);
+    color: white;
+    padding: 14px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+section a:hover {
+    background-color: var(--yesil-hover);
+}
+
+/* Alt bilgi */
+footer {
+    background-color: var(--acik-yesil);
+    color: var(--metin);
+    text-align: center;
+    padding: 18px;
+    border-top: 1px solid var(--kenarlik);
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Ana sayfa karşılama alanı */
+main .karsilama {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+    padding: 30px 0;
+    background-color: transparent;
+}
+
+.ust-yazi {
+    color: var(--sicak);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.karsilama h2 {
+    font-size: 48px;
+    line-height: 1.15;
+    margin: 20px 0;
+    font-family: Georgia, serif;
+    font-weight: normal;
+}
+
+.karsilama p {
+    color: var(--ikincil-metin);
+    max-width: 450px;
+}
+
+.karsilama-gorsel img {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    object-position: center 40%;
+    border-radius: 10px;
+    display: block;
+}
+
+/* Sahiplenme adımları */
+main .surec {
+    background-color: transparent;
+    padding: 50px 0;
+    text-align: center;
+}
+
+.surec h2 {
+    font-size: 28px;
+}
+
+.adimlar {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.adim {
+    background-color: var(--beyaz);
+    padding: 25px;
+    border-radius: 8px;
+    text-align: left;
+    border: 1px solid var(--kenarlik);
+}
+
+.adim span {
+    font-size: 28px;
+    color: var(--sicak);
+    font-family: Georgia, serif;
+}
+
+.adim h3 {
+    color: var(--metin);
+    font-size: 20px;
+}
+
+.adim p {
+    font-size: 15px;
+    color: var(--ikincil-metin);
+}
+
+/* Bilgilendirme bölümü */
+main .bilgilendirme {
+    background-color: var(--beyaz);
+    padding: 35px;
+    margin-bottom: 30px;
+    border: 1px solid var(--kenarlik);
+    border-left: 4px solid var(--sicak);
+}
+
+.bilgilendirme h2 {
+    font-size: 26px;
+}
+
+.bilgilendirme p {
+    font-size: 16px;
+    margin-bottom: 0;
+}
+
+/* Sayfa başlıkları */
+main .sayfa-baslik {
+    background-color: transparent;
+    padding: 15px 0 30px;
+}
+
+.sayfa-baslik h2 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.sayfa-baslik p {
+    color: var(--ikincil-metin);
+    margin: 0;
+}
+
+/* Hayvan listeleme alanı */
+main .hayvan-bolumu {
+    background-color: transparent;
+    padding: 0;
+}
+
+/* Arama ve filtreleme */
+.filtreler {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.filtreler input,
+.filtreler select {
+    padding: 14px 18px;
+    border: 1px solid var(--girdi-kenarlik);
+    border-radius: 6px;
+    background-color: var(--beyaz);
+    color: var(--yesil);
+    font-size: 15px;
+}
+
+.filtreler input {
+    flex: 1;
+    min-width: 0;
+}
+
+.filtreler select {
+    min-width: 200px;
+}
+
+.filtreler input:focus,
+.filtreler select:focus {
+    outline: 2px solid var(--odak);
+}
+
+#sonucSayisi {
+    color: var(--ikincil-metin);
+    font-size: 14px;
+}
+
+/* Hayvan kartlarının yerleşimi */
+.hayvan-listesi {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+/* Hayvan kartları */
+.hayvan-kart {
+    background-color: var(--beyaz);
+    border: 1px solid var(--kenarlik);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.hayvan-kart:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Hayvan fotoğrafları */
+.kart-fotograf {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    overflow: hidden;
+}
+
+.kart-fotograf img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Kartın yazı bölümü */
+.kart-icerik {
+    padding: 20px;
+}
+
+.kart-baslik {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.kart-baslik h3 {
+    font-family: Georgia, serif;
+    color: var(--metin);
+    font-size: 26px;
+    font-weight: normal;
+    margin: 0;
+}
+
+/* Favori butonu */
+.favori-buton {
+    background-color: var(--zemin);
+    border: 1px solid var(--kenarlik);
+    color: var(--sicak);
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.favori-buton:hover {
+    background-color: var(--acik-sicak);
+}
+
+.favori-buton.secili {
+    background-color: var(--acik-sicak);
+    color: #B45C4C;
+}
+
+/* Hayvan türü */
+.tur-etiket {
+    display: inline-block;
+    background-color: var(--acik-yesil);
+    color: var(--yesil);
+    padding: 5px 12px;
+    border-radius: 4px;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+/* Yaş ve cinsiyet */
+.hayvan-kart .hayvan-bilgi {
+    font-size: 14px;
+    color: var(--ikincil-metin);
+}
+
+/* Hayvan açıklaması */
+.hayvan-kart .hayvan-aciklama {
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 45px;
+}
+
+/* Sahiplenme butonu */
+.hayvan-kart .sahiplen-buton {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    padding: 12px;
+    background-color: var(--yesil);
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.hayvan-kart .sahiplen-buton:hover {
+    background-color: var(--yesil-hover);
+}
+
+/* Tablet uyumluluğu */
+@media (max-width: 1000px) {
+    .hayvan-listesi {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Küçük ekran uyumluluğu */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    main section {
+        padding: 40px 25px;
+    }
+
+    section h2 {
+        font-size: 28px;
+    }
+
+    main .karsilama {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .karsilama h2 {
+        font-size: 36px;
+    }
+
+    .karsilama-gorsel img {
+        height: 280px;
+    }
+
+    .adimlar {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    main .bilgilendirme {
+        padding: 25px;
+    }
+}
+
+/* Telefon uyumluluğu */
+@media (max-width: 600px) {
+    .hayvan-listesi {
+        grid-template-columns: 1fr;
+    }
+
+    .filtreler {
+        flex-direction: column;
+    }
+
+    .filtreler select {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .sayfa-baslik h2 {
+        font-size: 30px;
+    }
+}
+
+/* Boş favoriler sayfası */
+.favori-bos {
+    grid-column: 1 / -1;
+    text-align: center;
+    background-color: var(--beyaz);
+    border-radius: 10px;
+    padding: 55px 25px;
+    margin-top: 15px;
+    border: 1px solid var(--kenarlik);
+}
+
+.bos-kalp {
+    font-size: 65px;
+    color: var(--sicak);
+}
+
+.favori-bos h3 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: 28px;
+    color: var(--metin);
+    margin: 15px 0;
+}
+
+.favori-bos p {
+    font-size: 16px;
+    color: var(--ikincil-metin);
+}
+
+/* Başvuru formu */
+main .basvuru-alani {
+    max-width: 850px;
+    margin: 0 auto 30px;
+    background-color: var(--beyaz);
+    border: 1px solid var(--kenarlik);
+    border-radius: 10px;
+    padding: 35px;
+}
+
+.basvuru-alani h3 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: 28px;
+    color: var(--metin);
+    margin-top: 0;
+}
+
+.basvuru-alani .demo-notu {
+    font-size: 14px;
+    background-color: var(--acik-sicak);
+    color: #695344;
+    padding: 12px 15px;
+    border-radius: 5px;
+    margin-bottom: 25px;
+}
+
+.form-satir {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.form-grup {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.form-grup label,
+.form-grup legend {
+    color: var(--metin);
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.form-grup input:not([type="radio"]),
+.form-grup select,
+.form-grup textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid var(--girdi-kenarlik);
+    border-radius: 5px;
+    background-color: var(--beyaz);
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color: var(--metin);
+}
+
+.form-grup textarea {
+    resize: vertical;
+}
+
+.form-grup input:focus,
+.form-grup select:focus,
+.form-grup textarea:focus {
+    outline: 2px solid var(--odak);
+}
+
+fieldset.form-grup {
+    border: none;
+    padding: 0;
+    min-width: 0;
+}
+
+/* Deneyim seçenekleri */
+.radio-grup {
+    display: flex;
+    gap: 25px;
+    margin-top: 10px;
+}
+
+.radio-grup label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: normal;
+}
+
+.radio-grup input,
+.onay-alani input {
+    accent-color: var(--yesil);
+}
+
+/* Sorumluluk onayı */
+.onay-alani {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+/* Başvuru butonu */
+.basvuru-buton {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--yesil);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.basvuru-buton:hover {
+    background-color: var(--yesil-hover);
+}
+
+/* Form sonuç mesajları */
+#formMesaj {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+#formMesaj.hata {
+    background-color: #FBE9E7;
+    color: #A33D32;
+    padding: 15px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+#formMesaj.basarili {
+    background-color: var(--acik-yesil);
+    color: var(--yesil);
+    padding: 15px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+/* Başvuru sayfası mobil uyumluluğu */
+@media (max-width: 600px) {
+
+    main .basvuru-alani {
+        padding: 22px;
+    }
+
+    .form-satir {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}
+
+/* Hakkımızda sayfası */
+main .hakkimizda-tanitim {
+    background-color: transparent;
+    padding: 10px 0 25px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid var(--kenarlik);
+    border-radius: 0;
+}
+
+.hakkimizda-tanitim h2,
+.sorumluluk h2,
+.sss h2,
+.proje-bilgisi h2 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: 30px;
+}
+
+.hakkimizda-tanitim p {
+    font-size: 16px;
+    color: var(--ikincil-metin);
+    line-height: 1.8;
+}
+
+/* Platform istatistikleri */
+main .istatistikler {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    background-color: transparent;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+.istatistik {
+    background-color: var(--beyaz);
+    border-radius: 8px;
+    text-align: center;
+    padding: 25px 15px;
+    border: 1px solid var(--kenarlik);
+}
+
+.istatistik span {
+    font-family: Georgia, serif;
+    font-size: 44px;
+    color: var(--sicak);
+}
+
+.istatistik p {
+    font-size: 16px;
+    color: var(--metin);
+    margin: 10px 0 0;
+}
+
+/* Sahiplenme sorumlulukları */
+main .sorumluluk {
+    background-color: transparent;
+    border-bottom: 1px solid var(--kenarlik);
+    border-radius: 0;
+    padding: 10px 0 25px;
+    margin-bottom: 30px;
+}
+
+.sorumluluk p {
+    font-size: 16px;
+}
+
+.sorumluluk ul {
+    padding-left: 22px;
+    color: var(--ikincil-metin);
+    line-height: 2;
+    font-size: 16px;
+}
+
+.sorumluluk li::marker {
+    color: var(--sicak);
+}
+
+/* Sıkça sorulan sorular */
+main .sss {
+    background-color: transparent;
+    padding: 15px 0 35px;
+}
+
+.sss details {
+    background-color: var(--beyaz);
+    border: 1px solid var(--kenarlik);
+    border-radius: 6px;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+.sss summary {
+    padding: 20px;
+    font-size: 16px;
+    color: var(--metin);
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.sss summary:hover {
+    background-color: var(--acik-yesil);
+}
+
+.sss details[open] summary {
+    background-color: var(--acik-yesil);
+}
+
+.sss details p {
+    padding: 0 20px 15px;
+    font-size: 15px;
+    line-height: 1.8;
+    color: var(--ikincil-metin);
+}
+
+/* Kapanış bölümü */
+main .proje-bilgisi {
+    background-color: transparent;
+    padding: 15px 0 25px;
+    margin-bottom: 25px;
+}
+
+.proje-bilgisi p {
+    font-size: 16px;
+}
+
+/* Proje açıklaması */
+.proje-notu {
+    color: var(--ikincil-metin);
+    font-size: 13px;
+    line-height: 1.6;
+    text-align: center;
+    margin: 25px 0;
+}
+
+/* Hakkımızda mobil uyumluluğu */
+@media (max-width: 600px) {
+
+    main .hakkimizda-tanitim,
+    main .sorumluluk,
+    main .proje-bilgisi {
+        padding: 10px 0 20px;
+    }
+
+    main .istatistikler {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .hakkimizda-tanitim h2,
+    .sorumluluk h2,
+    .sss h2,
+    .proje-bilgisi h2 {
+        font-size: 26px;
+    }
+
+    .sss summary {
+        font-size: 15px;
+        padding: 16px;
+    }
+}
+
+
+/* Tanıtım alanlarının tasarımı */
+
+.karsilama h2 {
+    color: var(--yesil-hover);
+    font-size: 46px;
+}
+
+.karsilama .karsilama-detay {
+    color: var(--sicak);
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.surec h2,
+.bilgilendirme h2 {
+    color: var(--yesil-hover);
+}
+
+.adim {
+    border-top: 3px solid var(--sicak);
+}
+
+main .bilgilendirme {
+    background-color: var(--acik-sicak);
+}
+
+/* Hakkımızda tanıtım alanı */
+
+main .hakkimizda-tanitim {
+    background-color: var(--acik-sicak);
+    border: none;
+    border-left: 5px solid var(--sicak);
+    border-radius: 8px;
+    padding: 35px 40px;
+    margin-bottom: 40px;
+}
+
+.hakkimizda-tanitim h2,
+.sorumluluk h2,
+.sss h2 {
+    color: var(--yesil-hover);
+    font-size: 32px;
+}
+
+.hakkimizda-tanitim p {
+    max-width: 950px;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Bakım bilgi kartları */
+
+.bakim-alanlari {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.bakim-karti {
+    background-color: var(--beyaz);
+    border: 1px solid var(--kenarlik);
+    border-radius: 8px;
+    padding: 25px;
+}
+
+.bakim-karti h3 {
+    color: var(--yesil-hover);
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.bakim-karti p {
+    color: var(--ikincil-metin);
+    font-size: 15px;
+    margin-bottom: 0;
+}
+
+/* Sıkça sorulan sorular */
+
+.sss summary {
+    color: var(--yesil-hover);
+}
+
+/* Alt bilgi */
+
+footer {
+    background-color: var(--acik-yesil);
+    padding: 25px;
+}
+
+footer p:first-child {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-weight: bold;
+    color: var(--yesil-hover);
+}
+
+footer p:last-child {
+    font-size: 13px;
+    color: var(--ikincil-metin);
+}
+
+/* Mobil görünüm */
+
+@media (max-width: 768px) {
+
+    .karsilama h2 {
+        font-size: 34px;
+    }
+
+    main .hakkimizda-tanitim {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .bakim-alanlari {
+        grid-template-columns: 1fr;
+    }
+
+    .hakkimizda-tanitim h2,
+    .sorumluluk h2,
+    .sss h2 {
+        font-size: 26px;
+    }
+}
+
+
+/* Sayfalama */
+.sayfalama {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 35px;
+    margin-bottom: 20px;
+}
+
+.sayfalama button {
+    background-color: var(--beyaz);
+    color: var(--yesil-hover);
+    border: 1px solid var(--kenarlik);
+    border-radius: 5px;
+    padding: 10px 16px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.sayfalama button:hover:not(:disabled) {
+    background-color: var(--acik-sicak);
+}
+
+.sayfalama button.secili-sayfa,
+.sayfalama button.secili-sayfa:hover {
+    background-color: var(--yesil);
+    color: white;
+}
+
+.sayfalama button:disabled {
+    opacity: 0.4;
+    cursor: default;
+}
+
+.sayfalama:empty {
+    display: none;
+}
+
+/* Gelişmiş filtreleme alanı */
+.filtreler {
+    flex-wrap: wrap;
+}
+
+.filtreler input {
+    min-width: 220px;
+}
+
+.filtreler select {
+    min-width: 160px;
+}
+
+@media (max-width: 768px) {
+    .filtreler input,
+    .filtreler select {
+        width: 100%;
+        min-width: 0;
+    }
+}

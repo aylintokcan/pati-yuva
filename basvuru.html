@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PatiYuva - Başvuru</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>PatiYuva</h1>
+
+        <nav>
+            <a href="index.html">Ana Sayfa</a>
+            <a href="hayvanlar.html">Hayvanlar</a>
+            <a href="favoriler.html">Favoriler</a>
+            <a href="basvuru.html" class="aktif">Başvuru</a>
+            <a href="hakkimizda.html">Hakkımızda</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="sayfa-baslik">
+            <h2>Sahiplenme Başvurusu</h2>
+            <p>Yeni dostunuza bir yuva açmak için ilk adımı atın.</p>
+        </section>
+
+        <section class="basvuru-alani">
+
+            <h3>Başvuru Bilgileri</h3>
+
+            <form id="basvuruFormu" novalidate>
+
+                <div class="form-satir">
+
+                    <div class="form-grup">
+                        <label for="adSoyad">Ad Soyad</label>
+                        <input type="text" id="adSoyad"
+                               placeholder="Örnek ad soyad" required>
+                    </div>
+
+                    <div class="form-grup">
+                        <label for="email">E-posta</label>
+                        <input type="email" id="email"
+                               placeholder="ornek@example.com" required>
+                    </div>
+
+                </div>
+
+                <div class="form-satir">
+
+                    <div class="form-grup">
+                        <label for="hayvanSecim">
+                            Sahiplenmek istediğiniz hayvan
+                        </label>
+
+                        <select id="hayvanSecim" required>
+                            <option value="">Hayvan seçiniz</option>
+                        </select>
+                    </div>
+
+                    <div class="form-grup">
+                        <label for="yasamAlani">Yaşam alanınız</label>
+
+                        <select id="yasamAlani" required>
+                            <option value="">Seçiniz</option>
+                            <option value="apartman">Apartman dairesi</option>
+                            <option value="bahceli">Bahçeli ev</option>
+                            <option value="diger">Diğer</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <fieldset class="form-grup">
+
+                    <legend>
+                        Daha önce evcil hayvan beslediniz mi?
+                    </legend>
+
+                    <div class="radio-grup">
+
+                        <label>
+                            <input type="radio" name="deneyim" value="evet">
+                            Evet
+                        </label>
+
+                        <label>
+                            <input type="radio" name="deneyim" value="hayir">
+                            Hayır
+                        </label>
+
+                    </div>
+
+                </fieldset>
+
+                <div class="form-grup">
+                    <label for="neden">
+                        Neden sahiplenmek istiyorsunuz?
+                    </label>
+
+                    <textarea id="neden" rows="5"
+                              placeholder="Kısaca açıklayınız..." required></textarea>
+                </div>
+
+                <label class="onay-alani">
+                    <input type="checkbox" id="onay">
+                    Hayvan bakımının sorumluluklarını kabul ediyorum.
+                </label>
+
+                <button type="submit" class="basvuru-buton">
+                    Başvuruyu Tamamla
+                </button>
+
+                <p class="proje-notu">
+                    Lütfen örnek bilgiler kullanınız.
+                    Girilen bilgiler gönderilmez veya saklanmaz.
+                </p>
+
+                <div id="formMesaj" role="status"></div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>PatiYuva</p>
+        <p>&copy; 2026 PatiYuva | Tüm Hakları Saklıdır.</p>
+    </footer>
+    
+    <script src="js/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PatiYuva - Hayvanlar</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>PatiYuva</h1>
+
+        <nav>
+            <a href="index.html">Ana Sayfa</a>
+            <a href="hayvanlar.html" class="aktif">Hayvanlar</a>
+            <a href="favoriler.html">Favoriler</a>
+            <a href="basvuru.html">Başvuru</a>
+            <a href="hakkimizda.html">Hakkımızda</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="sayfa-baslik">
+            <h2>Yuva Arayan Dostlarımız</h2>
+            <p>Yeni yol arkadaşını keşfet.</p>
+        </section>
+
+        <section class="hayvan-bolumu">
+
+            <div class="filtreler">
+
+                <input type="search" id="arama"
+                       placeholder="İsme göre ara..."
+                       aria-label="Hayvan ara">
+
+                
+                <select id="turFiltre" aria-label="Hayvan türü">
+                    <option value="hepsi">Tüm hayvanlar</option>
+                    <option value="Kedi">Kediler</option>
+                    <option value="Köpek">Köpekler</option>
+                    <option value="Kuş">Kuşlar</option>
+                    <option value="Tavşan">Tavşanlar</option>
+                    <option value="Hamster">Hamsterlar</option>
+                </select>
+
+                <select id="cinsiyetFiltre" aria-label="Cinsiyet">
+                    <option value="hepsi">Tüm cinsiyetler</option>
+                    <option value="Dişi">Dişi</option>
+                    <option value="Erkek">Erkek</option>
+                </select>
+
+                <select id="yasFiltre" aria-label="Yaş">
+                    <option value="hepsi">Tüm yaşlar</option>
+                    <option value="yavru">1 yaşından küçük</option>
+                    <option value="genc">1-3 yaş</option>
+                    <option value="yetiskin">4 yaş ve üzeri</option>
+                </select>
+
+            </div>
+
+            <p id="sonucSayisi"></p>
+
+            <div id="hayvanListesi" class="hayvan-listesi">
+            </div>
+            <div id="sayfalama" class="sayfalama"></div>
+
+        </section>
+
+    </main>
+
+   <footer>
+        <p>PatiYuva</p>
+        <p>&copy; 2026 PatiYuva | Tüm Hakları Saklıdır.</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>
+
